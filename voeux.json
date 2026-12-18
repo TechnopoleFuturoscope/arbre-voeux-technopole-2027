@@ -1,0 +1,16 @@
+{
+  "voeux": [
+    {
+      "id": 1,
+      "texte": "Que 2027 soit une année riche en innovations !"
+    },
+    {
+      "id": 2,
+      "texte": "De belles rencontres entre les entreprises de la Technopole !"
+    },
+    {
+      "id": 3,
+      "texte": "Ensemble, faisons briller les 40 ans de la Technopole !"
+    }
+  ]
+}
